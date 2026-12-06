@@ -1,1 +1,63 @@
 /*  your css code here. If applicable */
+body{
+	background-color:#f6f6f6;
+}
+
+.shopping-cart{
+	padding-bottom:50px
+}
+.shopping-cart .block-heading {
+  padding-top: 50px;
+  margin-bottom: 40px;
+}
+
+.shopping-cart .block-heading h2 {
+  color: #3b99e0;
+  margin-bottom: 1.2rem;
+}
+
+.shopping-cart .block-heading p {
+  max-width: 440px;
+  margin: auto;
+  opacity: 0.7;
+}
+
+/* Piece 2: Product Rows */
+.shopping-cart .items .product {
+  padding: 25px 30px;
+}
+
+.shopping-cart .items .product .image {
+  max-height: 150px;
+}
+
+.shopping-cart .items .product .product-name a {
+  color: #3b99e0;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.shopping-cart .items .product .product-info {
+  font-size: 0.85rem;
+  color: #444;
+  line-height: 1.6;
+}
+
+.shopping-cart .items .product .quantity-input {
+  width: 75px;
+  text-align: center;
+}
+
+.shopping-cart .items .product .price {
+  font-weight: 600;
+  font-size: 1.25rem;
+  color: #333;
+}
+
+/* Piece 3: Summary Sidebar */
+.shopping-cart .summary {
+  border-top: 2px solid #5ea4f3;
+  background-color: #f7fbff;
+  height: 100%;
+  padding: 35px 30px;
+}
